@@ -1,0 +1,16 @@
+{
+  "name": "techdr-app",
+  "private": true,
+  "scripts": {
+    "postinstall": "pnpm --filter @techdr/shared build",
+    "dev": "pnpm -r dev",
+    "build": "pnpm -r build",
+    "mobile:ios": "pnpm --filter mobile ios",
+    "web:dev": "pnpm --filter web dev",
+    "mobile:dev": "pnpm --filter mobile dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  },
+  "packageManager": "pnpm@9.0.0"
+}

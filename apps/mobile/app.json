@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "TechDr",
+    "slug": "techdr",
+    "version": "1.0.0",
+    "scheme": "techdr",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.techdr.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.techdr.app"
+    },
+    "plugins": ["expo-router", "expo-secure-store"]
+  }
+}
