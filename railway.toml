@@ -1,0 +1,9 @@
+# Railway config for techdr-app (monorepo – deploys web)
+# Use with repo root as root directory; do not set Root Directory to apps/web.
+
+[build]
+builder = "nixpacks"
+buildCommand = "pnpm install && pnpm --filter web build"
+
+[deploy]
+startCommand = "pnpm --filter web start"
